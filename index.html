@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <title>WebStorage Table</title>
+  <script src="app.js" defer></script>
+  <style>
+    table { border-collapse: collapse; width: 400px; margin-top: 10px; }
+    td, th { border: 1px solid #333; padding: 5px; text-align: center; }
+    span.delete-btn { cursor: pointer; color: red; font-weight: bold; }
+  </style>
+</head>
+
+<body onload="updateTable()">
+
+<h2>Работа с WebStorage</h2>
+
+<label>
+  Ключ: <input type="text" id="keyInput">
+</label>
+<br>
+<label>
+  Значение: <input type="text" id="valueInput">
+</label>
+<br><br>
+
+<button onclick="saveItem()">Сохранить</button>
+<button onclick="clearStorage()">Очистить всё</button>
+
+<h3>Текущие записи:</h3>
+
+<table>
+  <thead>
+    <tr>
+      <th>Ключ</th>
+      <th>Значение</th>
+      <th>Удалить</th>
+    </tr>
+  </thead>
+
+  <tbody id="tableBody">
+  </tbody>
+</table>
+
+</body>
+</html>
